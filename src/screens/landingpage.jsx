@@ -15,7 +15,7 @@ import video from "./images/video.mp4";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faStar } from "@fortawesome/free-regular-svg-icons";
 import { FaInstagram, FaFacebookF, FaTwitter, FaYoutube, FaWhatsapp } from "react-icons/fa";
-
+import footer from "./images/footer-logo.png";
 
 const features = [
   { icon: "💰", title: "Transparent Pricing", description: "Instantly view costs as you design no hidden fees. Every choice you make updates pricing in real-time so you stay in full control of your budget." },
@@ -562,7 +562,7 @@ function Landingpage() {
       <footer className="footer">
       <div className="footer-top">
         <div className="footer-left">
-          <img src={logo} alt="DAR Logo" className="footer-logo"/>
+          <img src={footer} alt="DAR Logo" className="footer-logo"/>
           <p>support@dar.com</p>
           <p>+965 1234 6584</p>
           <p>+965 1234 6584</p>
@@ -602,12 +602,12 @@ function Landingpage() {
       </div>
 
       <div className="footer-bottom">
-     <div className="social-icons">
-  <FaInstagram />
-  <FaFacebookF />
-  <FaTwitter /> 
-  <FaYoutube />
-  <FaWhatsapp />
+        <div className="social-icons">
+  <FaInstagram  className="border"/>
+  <FaFacebookF  className="border"/>
+  <FaTwitter  className="border"/> 
+  <FaYoutube  className="border"/>
+  <FaWhatsapp  className="border"/>
 </div>
         <p>Copyright © 2025 Dar. All rights reserved.</p>
       </div>
